@@ -1,0 +1,61 @@
+{
+  "network": "Stellar Testnet (Test SDF Network ; September 2015)",
+  "jobId": "32e1bb95",
+  "memo": "AUDIT:32e1bb95",
+  "priceXlm": "0.5000000",
+  "merchantAccountId": "GD5IQ2I7WJ2VE5PDBBOLY7OYB667BLWACXLGNXNN3DE3QK3ET4YLH2CR",
+  "buyerAccountId": "GAYKEENZ2IBP4LC5TLANTUOXY4BEWKOBYE5RDPSBYMWWL4E3SGBEDM66",
+  "txHash": "ab41f4daa022e3559be2a73372267c86ae603e810134a3d5dcf909d3e206441a",
+  "ledger": 6346132,
+  "createdAt": "2026-12-20T08:11:56Z",
+  "horizonUrl": "https://horizon-testnet.stellar.org/transactions/ab41f4daa022e3559be2a73372267c86ae603e810134a3d5dcf909d3e206441a",
+  "explorerUrl": "https://stellar.expert/explorer/testnet/tx/ab41f4daa022e3559be2a73372267c86ae603e810134a3d5dcf909d3e206441a",
+  "verification": {
+    "valid": true,
+    "txHash": "ab41f4daa022e3559be2a73372267c86ae603e810134a3d5dcf909d3e206441a"
+  },
+  "sampleAuditScore": 71,
+  "sampleAuditReport": {
+    "target": "https://demo-client.example.com/",
+    "checkedAt": "2026-12-20T08:11:57.532Z",
+    "score": 71,
+    "htmlLength": 347,
+    "checks": [
+      {
+        "id": "title_present",
+        "passed": true,
+        "detail": "Document <title> present."
+      },
+      {
+        "id": "meta_description",
+        "passed": true,
+        "detail": "Meta description present."
+      },
+      {
+        "id": "canonical_link",
+        "passed": false,
+        "detail": "Missing <link rel=\"canonical\">."
+      },
+      {
+        "id": "json_ld",
+        "passed": false,
+        "detail": "Missing application/ld+json schema."
+      },
+      {
+        "id": "safe_blank_links",
+        "passed": true,
+        "detail": "No unsafe target=_blank links detected."
+      },
+      {
+        "id": "raw_html_body",
+        "passed": true,
+        "detail": "Raw HTML contains readable text (>=80 chars)."
+      },
+      {
+        "id": "robots_txt",
+        "passed": true,
+        "detail": "robots.txt returned HTTP 200."
+      }
+    ]
+  }
+}
